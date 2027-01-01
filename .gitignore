@@ -221,3 +221,42 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Local vector indexes
+*.faiss
+
+# Private uploaded documents
+uploads/
+
+# Gradio temporary files
+.gradio/
+
+# Testing artifacts
+.pytest_cache/
+.coverage
+
+# Operating system files
+.DS_Store
+Thumbs.db
