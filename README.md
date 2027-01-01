@@ -208,7 +208,6 @@ Never commit API keys or generated dashboard passwords to GitHub.
 - Analyze prompt injection risks in LLM-powered applications.
 
 ## Application Interface
-
 The Gradio dashboard provides five primary workspaces:
 
 - Autonomous Research
@@ -219,6 +218,14 @@ The Gradio dashboard provides five primary workspaces:
 
 Users can generate research reports, inspect evidence, review
 evaluation metrics, upload PDF documents, and monitor agent logs.
+
+### NexusAI Dashboard
+
+![NexusAI Dashboard](assets/dashboard.png)
+
+The interactive dashboard provides autonomous research,
+document intelligence, human approval, execution analytics,
+and research history through a unified interface.
 
 ## Limitations
 
