@@ -1,0 +1,14 @@
+google-genai
+langgraph
+langchain-core
+pydantic
+sentence-transformers
+faiss-cpu
+pymupdf
+ddgs
+numpy
+pandas
+matplotlib
+gradio
+python-dotenv
+pytest
