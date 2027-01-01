@@ -2,6 +2,7 @@
 # NexusAI
 
 ### Autonomous Multi-Agent Research Intelligence System
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kritikaasharmaa214/NexusAI-Multi-Agent-Research-System/blob/main/NexusAI_Multi_Agent_System.ipynb)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Generative AI](https://img.shields.io/badge/Generative_AI-8B5CF6?style=for-the-badge)
@@ -174,7 +175,7 @@ or adversarial attacks.
 
 1. Open the notebook:
 
-   `notebooks/NexusAI_Multi_Agent_System.ipynb`
+   `NexusAI_Multi_Agent_System.ipynb
 
 2. Download the notebook and upload it to Google Colab.
 
