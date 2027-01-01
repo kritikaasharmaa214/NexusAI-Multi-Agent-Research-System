@@ -221,7 +221,7 @@ evaluation metrics, upload PDF documents, and monitor agent logs.
 
 ### NexusAI Dashboard
 
-![NexusAI Dashboard](assets/dashboard.png)
+![NexusAI Dashboard](assets/dashboard.png.png)
 
 The interactive dashboard provides autonomous research,
 document intelligence, human approval, execution analytics,
